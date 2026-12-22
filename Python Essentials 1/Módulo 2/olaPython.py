@@ -29,3 +29,4 @@ print(0o123) # octal
 
 print(3E8) # 3 x 10^8
 
+print(1e-22) # 1 x 10^-22
